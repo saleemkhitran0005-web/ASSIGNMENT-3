@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+.header {
+    background-image: url('PICS/BG.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-content {
+    margin-top: 100px;
+}
+
+.explore-btn {
+    background-color: #ff5a5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.places {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.card {
+    display: flex;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    max-width: 800px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 200px;
+    height: auto;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.more-btn {
+    background-color: #ff5a5f;
+    color: #fff;
+    border: 1px solid #ff5a5f;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    padding: 40px 0;
+}
+
+.feature-card {
+    background-color: #444;
+    color: white;
+    padding: 20px;
+    margin: 0 10px;
+    width: 250px;
+    border-radius: 8px;
+    text-align: center;
+}
+.card2{
+    background-color: #ff5a5f;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.social-media img {
+    width: 32px;
+    height: auto;
+    margin: 0 8px;
+    background-color: #f8f8f8;
+}
+
+
+
+
+.navigation-icons {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.nav-icon {
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(237, 232, 232);
+    font-weight: bold;
+}
+
+.nav-icon i {
+    margin: 0 5px;
+    font-size: 22px;
+}
+
